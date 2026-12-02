@@ -12,7 +12,7 @@ contrasena = input("Crea una contraseña (minimo 6 caracteres): ")
 
 #2 Rregistro y envio automatico de correo de verificacion
 try:
-    respuesta = supabase.auth.sing_up({
+    respuesta = supabase.auth.sign_up({
         "email": correo,
         "password": contrasena
     })
